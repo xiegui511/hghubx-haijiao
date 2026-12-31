@@ -2,11 +2,11 @@
 
 HGhubX v1 单文件视频源在线订阅仓库。
 
-- 源包：`com.haijiao.topic-video-v1.6.7.json`
+- 源包：`com.haijiao.topic-video-v1.6.8.json`
 - 源 ID：`com.haijiao.topic-video`
-- 版本：`1.6.7`
-- 在线订阅地址：`https://raw.githubusercontent.com/xiegui511/hghubx-haijiao/main/com.haijiao.topic-video-v1.6.7.json`
-- 一键导入：`hghubx://import?url=https://raw.githubusercontent.com/xiegui511/hghubx-haijiao/main/com.haijiao.topic-video-v1.6.7.json`
+- 版本：`1.6.8`
+- 在线订阅地址：`https://raw.githubusercontent.com/xiegui511/hghubx-haijiao/main/com.haijiao.topic-video-v1.6.8.json`
+- 一键导入：`hghubx://import?url=https://raw.githubusercontent.com/xiegui511/hghubx-haijiao/main/com.haijiao.topic-video-v1.6.8.json`
 - 网页入口：`https://xiegui511.github.io/hghubx-haijiao/`
 
 ## 导入
